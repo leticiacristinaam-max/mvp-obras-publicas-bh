@@ -36,7 +36,7 @@ A análise é **descritiva**: não há treinamento de modelos.
 
 | Arquivo | Descrição |
 |---|---|
-| `MVP_Obras_Publicas_BH (1).ipynb` | Notebook com o relatório completo: problema, dados, análise exploratória, decisões de pré-processamento, conclusão e checklist |
+| `MVP_Obras_Publicas_BH.ipynb` | Notebook com o relatório completo: problema, dados, análise exploratória, decisões de pré-processamento, conclusão e checklist |
 | `20261103_obras_publicas.csv` | Cópia fiel, sem alterações, do arquivo de novembro/2026 do conjunto "Obras públicas" (598 obras, 9 colunas, separador `;`, UTF-8) |
 
 ## Fonte dos dados
